@@ -15,3 +15,11 @@ export interface CognateSet {
 export interface LanguageFamily {
   id: string; name: string; color: string; languages: string[]; era: string
 }
+export interface MigrationNode {
+  id: string; name: string; word: string; gloss: string
+  region: string; step: number; parent: string | null
+}
+export interface MigrationStep {
+  id: number; era: string; year: number
+  title: string; event: string; description: string
+}

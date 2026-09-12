@@ -2,7 +2,7 @@
   <div class="min-h-screen bg-slate-900 text-slate-200">
     <header class="border-b border-slate-700 px-6 py-4">
       <h1 class="text-2xl font-bold text-cyan-400">语言词源图谱与多语系演化追踪</h1>
-      <p class="text-sm text-slate-500 mt-1">D3.js力导向图 · 印欧语系演化 · 同源词对照 · 500+词根</p>
+      <p class="text-sm text-slate-500 mt-1">D3.js力导向图 · 印欧语系演化 · 同源词对照 · 语系迁徙剧场 · 500+词根</p>
     </header>
     <div class="p-4 space-y-4">
       <div class="grid lg:grid-cols-3 gap-4">
@@ -42,6 +42,7 @@
           </div>
         </div>
       </div>
+      <MigrationTheater />
       <div class="bg-slate-800 rounded-lg p-4 border border-slate-700">
         <h3 class="text-sm font-bold text-slate-400 mb-3">同源词对照表</h3>
         <div class="flex gap-2 mb-3">
@@ -88,6 +89,7 @@
 import { ref, onMounted } from 'vue'
 import * as d3 from 'd3'
 import { useEtymologyStore, LANGUAGE_FAMILIES } from './store/etymology'
+import MigrationTheater from './components/MigrationTheater.vue'
 
 const store = useEtymologyStore()
 const svgRef = ref<SVGSVGElement | null>(null)
